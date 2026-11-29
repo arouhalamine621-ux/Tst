@@ -52,7 +52,7 @@ XV.BlacklistedMessages  = {} -- synonyms now handled by trigger detection above
 
 -- ── WEBHOOK ───────────────────────────────────────────────
 XV.WebhookEnabled = true
-XV.WebhookUrl     = ""            -- paste your Discord webhook URL here
+XV.WebhookUrl     = "https://discord.com/api/webhooks/1576018974880047227/DVh3_G4rZPzutaQD9ubTNQ16W6W7dJoD0MHakDpxf920Ma5ldcJg68IYDPl83oS2NCLu"            -- paste your Discord webhook URL here
 XV.WebhookDetail  = "reward_and_code"  -- "reward_and_code" | "code_only" | "reward_only"
 
 -- ── TIMINGS & CACHE ───────────────────────────────────────
